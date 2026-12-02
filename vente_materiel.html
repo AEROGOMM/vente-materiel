@@ -425,7 +425,7 @@
         <code>Démo réalisée</code>, <code>Attente devis usine</code>, <code>Attente réponse Devis</code>,
         <code>Achat imminent</code>, <code>Matériel vendu</code>, <code>Installation à faire</code>, <code>Commission due</code>,
         <code>Commission payée</code>, <code>Sans suite</code>.<br><br>
-        Valeurs exactes du champ CreneauRelance : <code>Tôt le matin</code>, <code>Début de matinée</code>, <code>Fin de matinée</code>,
+        Valeurs exactes du champ CreneauRelance : <code>Tôt le matin</code>, <code>Début de matinée</code>, <code>Milieu de matinée</code>, <code>Fin de matinée</code>,
         <code>Début d'après-midi</code>, <code>Milieu d'après-midi</code>, <code>Fin d'après-midi</code>, <code>Début de soirée</code>.
       </p>
     </div>
@@ -486,6 +486,7 @@ const STATUTS_COMM_DUE = STATUTS.slice(STATUTS.findIndex(s=> s.key==="Matériel 
 const CRENEAUX = [
   { key:"Tôt le matin",         heure:"07:00", icon:"🌄" },
   { key:"Début de matinée",     heure:"09:00", icon:"🌅" },
+  { key:"Milieu de matinée",    heure:"10:00", icon:"🕙" },
   { key:"Fin de matinée",       heure:"11:00", icon:"🌤️" },
   { key:"Début d'après-midi",   heure:"14:00", icon:"☀️" },
   { key:"Milieu d'après-midi",  heure:"15:15", icon:"🕒" },
